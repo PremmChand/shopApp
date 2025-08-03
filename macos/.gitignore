@@ -1,0 +1,14 @@
+# Flutter-related
+**/Flutter/ephemeral/
+**/Pods/
+
+# Xcode-related
+**/dgph
+**/xcuserdata/
+.dart_tool/
+.idea/
+.vscode/
+build/
+ios/Pods/
+.packages
+pubspec.lock
