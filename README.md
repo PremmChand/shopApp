@@ -1,16 +1,39 @@
-# shop_app_flutter
+# 🛍️ Flutter Provider State Management - Shopping Cart App
 
-A new Flutter project.
+This is a simple Flutter application built to demonstrate **Provider** state management. The app includes features such as:
 
-## Getting Started
+- 📦 Product listing
+- ➕ Add to cart
+- ❌ Remove from cart
+- 🛒 Real-time cart updates
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## 📱 Screenshots
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+| ![Home Screen](assets/images/home.png) | ![Home Screen](assets/images/home1.png) |
+|:--:|:--:|
+|  Home (Product List) | Home ( Products List) |
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+
+| ![Product Detail Screen](assets/images/product_detail.png) | ![Cart Screen](assets/images/cart.png) |
+|:--:|:--:|
+| Product Detail | Cart with Products  |
+
+
+
+| ![Delete Screen](assets/images/delet_cart.png) |
+|:--:|:--:|
+|  Product delete from cart|
+---
+
+## 🧠 State Management: Provider
+
+This project uses the [`provider`](https://pub.dev/packages/provider) package for managing app state efficiently.
+
+---
+
+## Developed by Premm Chand
+
+Let me know if you’d like to add badges (like Flutter version, stars, etc.) or deploy it on GitHub Pages for demo.
+
